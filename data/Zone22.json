@@ -14,11 +14,17 @@
             "percent": 100,
             "hz": 120
             },
-        {
+            {
             "user": "OM:)",
             "link": "https://youtube.com/shorts/seHInOaYzqM?si=pc5NUunGycfkq0sk",
             "percent": 100,
             "hz": 120
-        }
+            },
+            {
+            "user": "Sena",
+            "link": "https://youtube.com/shorts/hQ53w-KIVHQ?si=uZdaqLTA8C4B_0dx",
+            "percent": 100,
+            "hz": 120
+            }
     ]
 }
