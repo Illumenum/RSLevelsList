@@ -26,17 +26,23 @@
             "percent": 100,
             "hz": 60
             },
-        {
+            {
             "user": "Gabo8a",
             "link": "https://youtu.be/v3mPm_syBHg",
             "percent": 100,
             "hz":60
-        },
-        {
+            },
+            {
             "user": "rexzinal",
             "link": "https://youtube.com/shorts/_Qxzi-bgvvs?is=FwgIYuAiSBDJbuLK",
             "percent": 82,
             "hz": 120
-           }
+            },
+            {
+            "user": "Sena",
+            "link": "https://youtube.com/shorts/ZleUCaZG3tc?si=TbdLJJD4c2pm32Yu",
+            "percent": 100,
+            "hz": 120
+            }
     ]
 }
