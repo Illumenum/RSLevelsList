@@ -8,6 +8,11 @@
     "percentToQualify": "100",
     "password": "~",
     "records": [
-           
+           {
+            "user": "jjgh5467",
+            "link": "https://youtube.com/shorts/Yy5eQkT0Pps?si=4iVzxxpaTtZYSt3i",
+            "percent": 100,
+            "hz": 120
+           }
     ]
 }
