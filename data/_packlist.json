@@ -8,7 +8,7 @@
             "Passionate",
             "Legendary_Racing"
         ],
-        "colour": "#000000",
+        "colour": "#EAFF00",
         "score": 150,
         "records": [
             {
@@ -26,7 +26,7 @@
             "Jungle_Expedition",
             "Polar_Exploration"
         ],
-        "colour": "#000000",
+        "colour": "#A5D8FF",
         "score": 175,
         "records": [
             
@@ -41,7 +41,7 @@
             "Christmas",
             "New_Year"
         ],
-        "colour": "#000000",
+        "colour": "#C16DFF",
         "score": 200,
         "records": [
             
@@ -56,7 +56,7 @@
             "Midnight_Carnival",
             "Hallow_Night"
         ],
-        "colour": "#000000",
+        "colour": "#A04100",
         "score": 215,
         "records": [
             
@@ -71,7 +71,7 @@
             "Mechanical_Power",
             "Industrial_Base"
         ],
-        "colour": "#000000",
+        "colour": "#0AD21E",
         "score": 235,
         "records": [
             
@@ -86,7 +86,7 @@
             "Fruity_Paradise",
             "Newborn"
         ],
-        "colour": "#000000",
+        "colour": "#FF842F",
         "score": 255,
         "records": [
             
@@ -101,7 +101,7 @@
             "Deep_Space",
             "ET"
         ],
-        "colour": "#000000",
+        "colour": "#00BB7A",
         "score": 280,
         "records": [
             
@@ -116,7 +116,7 @@
             "Knit_Kingdom",
             "Lab_C"
         ],
-        "colour": "#000000",
+        "colour": "#0C0089",
         "score": 310,
         "records": [
             
@@ -131,7 +131,7 @@
             "Cave",
             "Neon"
         ],
-        "colour": "#000000",
+        "colour": "#4EFF00",
         "score": 335,
         "records": [
             
@@ -146,7 +146,7 @@
             "The_Chaos",
             "ADO7Y"
         ],
-        "colour": "#000000",
+        "colour": "#7D7B7B",
         "score": 445,
         "records": [
             
@@ -161,7 +161,7 @@
             "1UP",
             "RoboToy"
         ],
-        "colour": "#000000",
+        "colour": "#F900F5",
         "score": 575,
         "records": [
             
@@ -176,7 +176,7 @@
             "New_Year",
             "Auspicious_Jade_Rabbit"
         ],
-        "colour": "#000000",
+        "colour": "#9600CA",
         "score": 760,
         "records": [
             
@@ -191,10 +191,13 @@
             "ADO7Y",
             "Nirvana"
         ],
-        "colour": "#000000",
+        "colour": "#FF2833",
         "score": 890,
         "records": [
-            
+            {
+                "user": "jjgh5467",
+                "link": "https://youtu.be/k8_CIFlxzgM?si=3zRIID3oVV7LW1et"
+            }
         ]
     },
     {
@@ -206,7 +209,7 @@
             "Trailblaze",
             "TiMe-mory"
         ],
-        "colour": "#000000",
+        "colour": "#FF0057",
         "score": 1000,
         "records": [
             
