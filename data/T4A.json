@@ -43,6 +43,12 @@
             "link": "https://www.youtube.com/watch?v=QjZR_S1nmYY&t=933s",
             "percent": 100,
             "hz":60
+        },
+        {
+            "user": "Sena",
+            "link": "https://youtube.com/shorts/AXJjpuRttaY?si=25Ff8gACegevc3yy",
+            "percent": 100,
+            "hz": 120
         }
     ]
 }
