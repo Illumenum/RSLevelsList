@@ -37,12 +37,18 @@
             "link": "https://www.youtube.com/watch?v=6clj9gyyqyc",
             "percent": 100,
             "hz": 120
-             },
-        {
+            },
+            {
             "user": "Gabo8a",
             "link": "https://youtube.com/shorts/u4A1BVBDmaY",
             "percent": 100,
             "hz":60
-        }
+            },
+            {
+            "user": "unsen3mental",
+            "link": "https://youtu.be/8g3JkW7QHpQ?si=5aBaQbSrz5SPozLW",
+            "percent": 100,
+            "hz": 120
+            }
     ]
 }
