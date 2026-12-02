@@ -25,18 +25,24 @@
             "link": "https://www.youtube.com/watch?v=F8_ZfgrBvRo",
             "percent": 100,
             "hz": 120
-           },
-           {
+            },
+            {
             "user": "Sena",
             "link": "https://youtube.com/shorts/PMZzeQBLifM?si=EyJCq3QBbouN7asE",
             "percent": 100,
             "hz": 120
-           },
-        {
+            },
+            {
             "user": "Gabo8a",
             "link": "https://youtu.be/3SObygy3D0A",
             "percent": 100,
             "hz":60
-        }
+            },
+            {
+            "user": "Mythic",
+            "link": "https://youtu.be/TBtFeM4BlQM?si=q7A0H3bDo3BhQdBs",
+            "percent": 100,
+            "hz": 120
+            }
     ]
 }
