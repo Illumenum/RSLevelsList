@@ -25,6 +25,12 @@
             "link": "https://youtube.com/shorts/5dN-T-8R91E?si=uNh-F56yBAgG-tsd",
             "percent": 100,
             "hz": 60
-        }
+        },
+        {
+            "user": "DasherPotato19",
+            "link": "https://www.youtube.com/watch?v=zZYXl5H_Hdw&t=40s",
+            "percent": 100,
+            "hz": 120
+       }
     ]
 }
