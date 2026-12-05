@@ -32,11 +32,17 @@
             "percent": 100,
             "hz": 120
             },
-        {
+            {
             "user": "Gabo8a",
             "link": "https://youtu.be/QL-WR3Ygkek",
             "percent": 100,
             "hz":60
-        }
+            },
+            {
+            "user": "DasherPotato19",
+            "link": "https://youtube.com/shorts/WBa00iGjJcU?si=yzEUc644t02bU9sN",
+            "percent": 100,
+            "hz": 120
+            }
     ]
 }
