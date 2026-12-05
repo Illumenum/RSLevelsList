@@ -20,11 +20,17 @@
             "percent": 100,
             "hz": 120
        },
-        {
+       {
             "user": "Abnormalol",
             "link": "https://youtu.be/idn-SGBaenM?is=qOLo0sE5G73MdKrW",
             "percent": 100,
             "hz": 120
-        }
+       },
+       {
+            "user": "DasherPotato19",
+            "link": "https://youtube.com/shorts/FJ5KSMD2fXA?si=jPMStui6otmYiGGZ",
+            "percent": 100,
+            "hz": 120
+       }
     ]
 }
