@@ -38,11 +38,17 @@
             "percent": 100,
             "hz":60
             },
-        {
+            {
             "user": "OM:)",
             "link": "https://youtube.com/shorts/1zxJOX5YOlQ?si=_oE_7MUsBqx1wrAS",
             "percent": 100,
             "hz": 120
-        }
+            },
+            {
+            "user": "DasherPotato19",
+            "link": "https://www.youtube.com/watch?v=qAMUHl7R8zw&t=91s",
+            "percent": 100,
+            "hz": 120
+            }
     ]
 }
