@@ -49,6 +49,12 @@
             "link": "https://youtube.com/shorts/cvXpD99-WXw?si=GOJEyF2OULVAOFPS",
             "percent": 100,
             "hz": 60
-        }
+        },
+        {
+            "user": "DasherPotato19",
+            "link": "https://youtu.be/mg3ghLMiX6A?si=M-ARzleRx8soS8LV&t=10",
+            "percent": 100,
+            "hz": 120
+       }
     ]
 }
