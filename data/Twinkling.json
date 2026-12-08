@@ -13,13 +13,13 @@
             "link": "https://youtu.be/1ue4V3JWEqI?si=eiU9WtKWxbiCvRIA",
             "percent": 100,
             "hz": 120
-       },
-       {
+        },
+        {
             "user": "jjgh5467",
             "link": "https://youtube.com/shorts/qBWEnmV4krQ?si=IPo9ytJd-8J-ub6N",
             "percent": 100,
             "hz": 120
-       },
+        },
         {
             "user": "Abnormalol",
             "link": "https://youtu.be/x14XaVVdsvw?is=J4u41hTS1l77e0ck",
@@ -31,6 +31,12 @@
             "link": "https://m.taptap.io/post/11103035",
             "percent": 100,
             "hz": 60
+        },
+        {
+            "user": "Sena",
+            "link": "https://youtube.com/shorts/7DbWI5gGLKE?si=PWTcX3tnUaDOQ40m",
+            "percent": 100,
+            "hz": 120
         }
     ]
 }
