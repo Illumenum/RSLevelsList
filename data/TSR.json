@@ -8,5 +8,11 @@
     "percentToQualify": "91",
     "password": "~",
     "records": [
+        {
+            "user": "zhyvelle",
+            "link": "https://youtube.com/shorts/IJ5ZyaH4EHI?si=LIhzM-9dbPej4FUZ",
+            "percent": 100,
+            "hz": 120
+        }
     ]
 }
