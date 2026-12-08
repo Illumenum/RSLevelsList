@@ -40,7 +40,7 @@
         },
         {
             "user": "Gabo8a",
-            "link": "https://youtu.be/G-nnNUb3oFM",
+            "link": "https://m.taptap.io/post/9866468",
             "percent": 100,
             "hz":60
         },
@@ -55,12 +55,6 @@
             "link": "https://youtu.be/mg3ghLMiX6A?si=M-ARzleRx8soS8LV&t=10",
             "percent": 100,
             "hz": 120
-       },
-        {
-            "user": "Gabo8a",
-            "link": "https://m.taptap.io/post/9866468",
-            "percent": 100,
-            "hz": 60
-        }
+       }
     ]
 }
