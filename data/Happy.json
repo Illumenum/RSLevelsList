@@ -32,12 +32,18 @@
             "percent": 100,
             "hz": 120
             },
-        {
+            {
             "user": "Gabo8a",
             "link": "https://m.taptap.io/post/9990962",
             "percent": 100,
             "hz":60
-        }
+            },
+            {
+            "user": "Mythic",
+            "link": "https://youtu.be/E_4LCVaCJzw?si=zYg6bvBjsEOL3mus",
+            "percent": 100,
+            "hz": 120
+            }
 
     ]
 }
