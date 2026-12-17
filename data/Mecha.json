@@ -26,11 +26,17 @@
             "percent": 100,
             "hz": 120
             },
-        {
+            {  
             "user": "Gabo8a",
             "link": "https://m.taptap.io/post/10072469",
             "percent": 100,
             "hz": 60
-        }
+            },
+            {
+            "user": "Sena",
+            "link": "https://youtube.com/shorts/CD92hJKUxOA?si=lxscZW4F-qFLAoF1",
+            "percent": 100,
+            "hz": 120
+            }
     ]
 }
