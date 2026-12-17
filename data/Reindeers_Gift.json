@@ -5,50 +5,50 @@
     "creators": ["TSR","Squareroot"],
     "verifier": "SHAvibe",
     "verification": "https://www.youtube.com/watch?v=xTgQOee8ejE",
-    "percentToQualify": "93",
+    "percentToQualify": "100",
     "password": "~",
     "records": [
-        {
+            {
             "user": "jjgh5467",
             "link": "https://www.youtube.com/watch?v=8lmUGgPN8jA",
             "percent": 100,
             "hz": 120
-        },
-        {
+            },
+            {
             "user": "Abnormalol",
             "link": "https://youtu.be/ZvBD5UMlm_g?si=j9t39CnKOm1NqAyg",
             "percent": 100,
             "hz": 120
-        },
-        {
+            },
+            {
             "user": "Lunar MoonSky",
             "link": "https://youtu.be/taeIAuIxUgs?si=5hGWjLtvQCsWXeGg",
             "percent": 100,
             "hz": 60
-        },
-        {
+            },
+            {
             "user": "unsen3mental",
             "link": "https://youtu.be/uQHB0tGv7mI?si=5VJfq_RNmEpgtqcL",
             "percent": 100,
             "hz": 120
-        },
-        {
+            },
+            {
             "user": "Sena",
             "link": "https://youtube.com/shorts/FKXBsiqBCC4?si=Jko3p406GAp3FqYQ",
             "percent": 100,
             "hz": 120
-        },
-        {
+            },
+            {
             "user": "OM:)",
             "link": "https://youtube.com/shorts/yXPfPLUHrGs?si=1RVNomTAhcrDRlq-",
             "percent": 100,
             "hz": 60
-        },
-        {
+            },
+            {
             "user": "Gabo8a",
             "link": "https://m.taptap.io/post/10135406",
             "percent": 100,
             "hz": 60
-        }
+            }
     ]
 }
