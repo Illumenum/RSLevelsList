@@ -8,35 +8,41 @@
     "percentToQualify": "100",
     "password": "~",
     "records": [
-        {
+            {
             "user": "Izumi",
             "link": "https://www.youtube.com/shorts/_h_qSH_Ed8w",
             "percent": 100,
             "hz": 120
-        },
-        {
+            },
+            {
             "user": "jjgh5467",
             "link": "https://www.youtube.com/shorts/YGvoNcBJJEk",
             "percent": 100,
             "hz": 120
-        },
-        {
+            },
+            {
             "user": "OM:)",
             "link": "https://youtube.com/shorts/DrUvPB5hFlk?si=xKbhiWj8FqQzft-T",
             "percent": 100,
             "hz": 60
-        },
-        {
+            },
+            {
             "user": "Abnormalol",
             "link": "https://youtu.be/fbuUm7sUeaE?si=V70q-lJLss9ZgGxD",
             "percent": 100,
             "hz": 120
-        },
-        {
+            },
+            {
             "user": "Gabo8a",
             "link": "https://m.taptap.io/post/11168927",
             "percent": 100,
             "hz": 60
-        }
+            },
+            {
+            "user": "Sena",
+            "link": "https://youtube.com/shorts/iiDbsu2Cn3w?si=sRLS8dAdLQ3aRjl3",
+            "percent": 100,
+            "hz": 120
+            }
     ]
 }
