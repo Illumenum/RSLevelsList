@@ -14,17 +14,23 @@
             "percent": 100,
             "hz": 120
             },
-        {
+            {
             "user": "Abnormalol",
             "link": "https://youtu.be/VZKiMVTU5Nw?is=-esrGol0zPL2W6iB",
             "percent": 100,
             "hz": 120
-        },
-        {
+            },
+            {
             "user": "Gabo8a",
             "link": "https://m.taptap.io/post/10142873",
             "percent": 100,
             "hz": 60
-        }
+            },
+            {
+            "user": "Sena",
+            "link": "https://youtube.com/shorts/QwE8fknlhLE?si=Sqq14n5zXFFfdaIL",
+            "percent": 100,
+            "hz": 120
+            }
     ]
 }
