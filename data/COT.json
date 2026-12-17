@@ -5,32 +5,38 @@
     "creators": ["CG","SecinervTion","Sw","NL_Inyourarms"],
     "verifier": "Tuan Nguyen",
     "verification": "https://www.youtube.com/watch?v=XcofAt8xwxM",
-    "percentToQualify": "91",
+    "percentToQualify": "100",
     "password": "~",
     "records": [
-        {
+            {
             "user": "jjgh5467",
             "link": "https://www.youtube.com/shorts/CpJB_RhXONg",
             "percent": 100,
             "hz": 120
-        },
-        {
+            },
+            {
             "user": "OM:)",
             "link": "https://youtube.com/shorts/EPrGh189k6A?si=lDuUy6E8ewlL_bWA",
             "percent": 100,
             "hz": 60
-        },
-        {
+            },
+            {
             "user": "Abnormalol",
             "link": "https://youtu.be/ne_5hZza20M?si=tN0KRy6aBr8sDoiS",
             "percent": 100,
             "hz": 120
-        },
-        {
+            },
+            {
             "user": "Gabo8a",
             "link": "https://m.taptap.io/post/10261505",
             "percent": 100,
             "hz": 60
-        }
+            },
+            {
+            "user": "Sena",
+            "link": "https://youtu.be/eMBpoN1ttWg?si=_WIBOVvPmPSdN8ac",
+            "percent": 100,
+            "hz": 120
+            }
     ]
 }
