@@ -168,6 +168,57 @@
         ]
     },
     {
+        "name": "Technology Pack I",
+        "levels": [
+            "Microchip",
+            "Beat_Party",
+            "Future_Stronghold",
+            "Hub",
+            "Keplers_Dream"
+        ],
+        "colour": "#000000",
+        "score": 1600,
+        "records": [
+            {
+
+            }
+        ]
+    },
+    {
+        "name": "Technology Pack II",
+        "levels": [
+            "VFN",
+            "COT",
+            "E_Lab",
+            "Neon",
+            "Radiant_Shadow"
+        ],
+        "colour": "#000000",
+        "score": 1790,
+        "records": [
+            {
+
+            }
+        ]
+    },
+        {
+        "name": "Technology Pack III",
+        "levels": [
+            "Cave",
+            "Pipeline",
+            "Lab_C",
+            "ET",
+            "Psy_Music"
+        ],
+        "colour": "#000000",
+        "score": 1910,
+        "records": [
+            {
+
+            }
+        ]
+    },
+    {
         "name": "Insanity Pack",
         "levels": [
             "World_Cup",
