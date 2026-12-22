@@ -43,6 +43,12 @@
             "link": "https://youtube.com/shorts/o6kT2FVBH5o?si=n4-nQwuJ7JaD3mGS",
             "percent": 100,
             "hz": 120
+        },
+        {
+            "user": "RelockedUse",
+            "link": "https://youtu.be/KJCl8xLHgIs?t=23&si=RKq68k3oVsm3I_OB",
+            "percent": 100,
+            "hz":60
         }
     ]
 }
