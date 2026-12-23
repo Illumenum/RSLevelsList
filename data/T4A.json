@@ -25,36 +25,42 @@
             "link": "https://www.youtube.com/watch?v=YmtLm_QtUn8",
             "percent": 100,
             "hz": 120
-           },
-           {
+            },
+            {
             "user": "OM:)",
             "link": "https://youtube.com/shorts/nFaz0DfXs20?si=5CcxRsAXUNhTjRpw",
             "percent": 100,
             "hz": 60
-           },
-        {
+            },
+            {
             "user": "Gabo8a",
             "link": "https://m.taptap.io/post/9860764",
             "percent": 100,
             "hz":60
-        },
-        {
+            },
+            {
             "user": "RelockedUse",
             "link": "https://www.youtube.com/watch?v=QjZR_S1nmYY&t=933s",
             "percent": 100,
             "hz":60
-        },
-        {
+            },
+            {
             "user": "Sena",
             "link": "https://youtube.com/shorts/AXJjpuRttaY?si=25Ff8gACegevc3yy",
             "percent": 100,
             "hz": 120
-        },
-        {
+            },
+            {
             "user": "Pumpkin Man RS <3",
             "link": "https://youtube.com/shorts/RgEDofMrm-w?si=I5-lqTZYwigDTYEh",
             "percent": 100,
             "hz": 120
-        }
+            },
+            {
+            "user": "Illusionary",
+            "link": "https://youtube.com/shorts/03K7CxKfXws?si=XQ2-Tv9sPQpxwOR3",
+            "percent": 100,
+            "hz": 120
+            }
     ]
 }
