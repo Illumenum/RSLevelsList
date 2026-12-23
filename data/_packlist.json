@@ -48,6 +48,22 @@
         ]
     },
     {
+        "name": "Technology Pack I",
+        "levels": [
+            "Microchip",
+            "Beat_Party",
+            "Future_Stronghold",
+            "Hub",
+            "Keplers_Dream"
+        ],
+        "colour": "#1FEAF6",
+        "score": 720,
+        "records": [
+            {
+            }
+        ]
+    },
+    {
         "name": "Halloween Pack",
         "levels": [
             "TDOTD",
@@ -114,6 +130,22 @@
         ]
     },
     {
+        "name": "Technology Pack II",
+        "levels": [
+            "VFN",
+            "COT",
+            "E_Lab",
+            "Neon",
+            "Radiant_Shadow"
+        ],
+        "colour": "#52FF89",
+        "score": 1040,
+        "records": [
+            {
+            }
+        ]
+    },
+    {
         "name": "Co-Creation Pack III",
         "levels": [
             "Bouncing_City",
@@ -164,38 +196,6 @@
             {
                 "user": "Abnormalol",
                 "link": "https://youtu.be/jLky-YX5WpA?is=bZepQ1JG1MxIuncA"
-            }
-        ]
-    },
-    {
-        "name": "Technology Pack I",
-        "levels": [
-            "Microchip",
-            "Beat_Party",
-            "Future_Stronghold",
-            "Hub",
-            "Keplers_Dream"
-        ],
-        "colour": "#1FEAF6",
-        "score": 1600,
-        "records": [
-            {
-            }
-        ]
-    },
-    {
-        "name": "Technology Pack II",
-        "levels": [
-            "VFN",
-            "COT",
-            "E_Lab",
-            "Neon",
-            "Radiant_Shadow"
-        ],
-        "colour": "#52FF89",
-        "score": 1790,
-        "records": [
-            {
             }
         ]
     },
