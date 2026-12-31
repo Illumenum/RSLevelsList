@@ -8,53 +8,59 @@
     "percentToQualify": "100",
     "password": "~",
     "records": [
-        {
+            {
             "user": "Izumi",
             "link": "https://youtu.be/2pmXsNPEYvQ?si=rmfrTacc4N9YfuG7",
             "percent": 100,
             "hz": 120
-        },
-        {
+            },
+            {
             "user": "jjgh5467",
             "link": "https://www.youtube.com/shorts/hQeQ0Hc7r4s",
             "percent": 100,
             "hz": 120
-        },
-        {
+            },
+            {
             "user": "Abnormalol",
             "link": "https://youtu.be/bJlyS3UiR3A?si=tWrwL9jpFpOJsCOc",
             "percent": 100,
             "hz": 120
-        },
-        {
+            },
+            {
             "user": "OM:)",
             "link": "https://youtube.com/shorts/kbvzfNyOnww?si=-Qa7EwVybsr5KnGP",
             "percent": 100,
             "hz": 60
-        },
-        {
+            },
+            {
             "user": "dysrxia",
             "link": "https://youtube.com/shorts/98ovEj7BB3s?si=w720-o9FNn_YA1Xq",
             "percent": 100,
             "hz": 60
-        },
-        {
+            },
+            {
             "user": "Gabo8a",
             "link": "https://m.taptap.io/post/11127020",
             "percent": 100,
             "hz": 60
-        },
-        {
+            },
+            {
             "user": "Sena",
             "link": "https://youtube.com/shorts/kgcUIBZOvVc?si=Doi-sjxWTAMeum-4",
             "percent": 100,
             "hz": 120
-        },
-        {
+            },
+            {
             "user": "Pumpkin Man RS <3",
             "link": "https://youtube.com/shorts/FVAQcDSvnok?si=TAMu2un-f8QA9sc7",
             "percent": 100,
             "hz": 120
-        }
+            },
+            {
+            "user": "Mythic",
+            "link": "https://youtu.be/XuRDEXBuh6Q?si=U1F3J1cDUh394oUA",
+            "percent": 100,
+            "hz": 120
+            }
     ]
 }
